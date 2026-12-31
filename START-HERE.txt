@@ -1,0 +1,102 @@
+WORKORA TASK KIT
+Data Analytics - Task 6 of 7: A/B Testing & Hypothesis Testing
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+Zephyrlink Fibre is a made-up home broadband company. It started in Mumbai,
+Bengaluru and Pune in January 2023 and now sells fibre internet plans in
+more than 40 Indian cities. In October 2026 it tested a new one-page
+checkout against the current one on 34,995 website visitors. You will check
+the test, run a z-test or chi-square test, work out the confidence interval,
+effect size and sample size, and write a decision memo: launch the new
+checkout or keep the old one.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-ab-test-guide.pdf
+    The test design and every step: hypotheses, the split check, sample
+    size, the z-test, the chi-square test, the confidence interval and
+    effect size, with a worked example and decision rules.
+- 2-ab-test-calculator.xlsx
+    For Excel users: a test calculator, a sample-size calculator and a split
+    check. They show the guide's examples until you type in your own counts.
+- 3-decision-memo-template.docx
+    Your decision memo: the recommendation first, then the results, the
+    checks and the risks.
+- 4-ab-test-starter.ipynb
+    A Python notebook with the split check, the results table and a z-test
+    for desktop visitors worked out, plus cells for the full test,
+    chi-square, effect size, sample size, novelty and segments.
+- zephyrlink_checkout_ab_test.csv
+    The data: 34,995 visitors, one row each, with group, device, source,
+    visitor type and any order.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-ab-test-guide.pdf and write your hypotheses (H0 and H1).
+2.  Check the split between A and B (sample ratio mismatch).
+3.  Count visitors and orders in each group, work out the conversion rates,
+    and the sample size the test needed.
+4.  Run the two-sample z-test or the chi-square test and get the p-value.
+5.  Work out the 95% confidence interval, the relative lift and the effect
+    size (Cohen's h).
+6.  Check novelty, segments and revenue per visitor, then fill in
+    3-decision-memo-template.docx.
+
+WHAT TO HAND IN
+---------------
+- Your A/B test report or decision memo as a PDF, or a link to your Jupyter
+  or Colab notebook set to "anyone with the link can view".
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] H0 and H1 are written in words and in symbols.
+[ ] Conversion rates, z or chi-square, the p-value, the 95% interval and the
+    effect size are reported, with the visitors in each group.
+[ ] The split check and at least one of novelty, segments or revenue per
+    visitor are covered.
+[ ] The memo starts with a clear decision: launch B, keep A or run longer.
+[ ] Your name and "Workora Data Analytics Task 6" are on the report.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- SciPy statistics (scipy.stats)
+    https://docs.scipy.org/doc/scipy/reference/stats.html
+    chisquare, chi2_contingency and the normal distribution (norm), with
+    examples.
+- statsmodels: test for two proportions
+    https://www.statsmodels.org/stable/generated/statsmodels.stats.proportion.proportions_ztest.html
+    proportions_ztest: the two-sample z-test for conversion rates in one
+    line.
+- Evan Miller: sample size calculator
+    https://www.evanmiller.org/ab-testing/sample-size.html
+    A well-known calculator to check your sample size working.
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data files.
+- Microsoft Excel help
+    https://support.microsoft.com/en-us/excel
+    Search for Remove Duplicates, TRIM, VLOOKUP, COUNTIFS and PivotTables.
+
+PLEASE NOTE
+-----------
+- Zephyrlink Fibre is a made-up company, and all the data in this kit is
+  made up for practice. City names and map positions are real; everything
+  measured about them is invented. Do not use the numbers for business
+  decisions.
+- The notebook runs in Google Colab or Jupyter. In Colab: File > Upload
+  notebook, then use the Files panel (the folder button in the left sidebar
+  of Colab) to upload the data file before you run the cells.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
